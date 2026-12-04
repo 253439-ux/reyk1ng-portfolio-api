@@ -1,0 +1,50 @@
+{
+  "generated_at": "2026-11-28T20:24:08.297071+00:00",
+  "projects": [
+    {
+      "name": "BakingDesk",
+      "description": "Sistema de gestión para repostería: pedidos, productos, inventario y finanzas.",
+      "tags": [
+        "Java",
+        "MySQL",
+        "JS"
+      ],
+      "stage": "TERMINADO",
+      "demo_url": null,
+      "repo_url": "https://github.com/253439-ux"
+    },
+    {
+      "name": "Sumas de Riemann",
+      "description": "Calculadora visual que aproxima el área bajo una curva, con gráfica interactiva en tiempo real.",
+      "tags": [
+        "JavaScript",
+        "Plotly",
+        "Math.js"
+      ],
+      "stage": "TERMINADO",
+      "demo_url": null,
+      "repo_url": "https://github.com/253439-ux"
+    },
+    {
+      "name": "SwipeMarket",
+      "description": "Plataforma para conectar compradores y vendedores. Ahora mismo se está elaborando.",
+      "tags": [
+        "En desarrollo"
+      ],
+      "stage": "EN_PROCESO",
+      "demo_url": null,
+      "repo_url": null
+    }
+  ],
+  "medals": [
+    {
+      "title": "AWS Cloud Foundations",
+      "issuer": "AWS Academy",
+      "image_url": "img/certs/aws-cloud-foundations.png",
+      "credential_url": null,
+      "issued_label": null,
+      "featured": true
+    }
+  ],
+  "articles": []
+}
